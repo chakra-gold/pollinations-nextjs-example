@@ -13,7 +13,7 @@ All notable changes to this project are documented here. The format is based on
 - Favicons, Apple touch icon and Open Graph images; `pnpm-lock.yaml`.
 
 ### Changed
-- `package.json` renamed to `karma-pollinations` (version `0.1337`), made public, with a description and `react-icons`.
+- `package.json` renamed to `karma-pollinations` (version `0.1337`, `"private": false`), with a description and `react-icons`.
 
 ## [2024-09-14]
 
