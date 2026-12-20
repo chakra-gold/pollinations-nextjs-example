@@ -2,6 +2,19 @@
 
 This project showcases the integration of [Next.js](https://nextjs.org) with [Pollinations.ai](https://pollinations.ai) for creating generative content using React components.
 
+The home page is a small chat-based image generator: your prompt goes to `usePollinationsChat`, which answers with image
+parameters (prompt, seed, size and model) as JSON, and `PollinationsImage` renders the image.
+
+**Stack:** Next.js 14 (App Router) · React 18 · TypeScript · Tailwind CSS 3 · `@pollinations/react` · `react-icons`.
+
+## Recap (Sep 14–15, 2024)
+
+- **Sep 14, 2024:** project created from a Next.js 14 starter with `usePollinationsText` and `usePollinationsImage`
+  (a haiku and a lotus flower), then a `PollinationsMarkdown` poem and a markdown answer with an embedded image.
+- **Sep 15, 2024:** the home page became the chat-based image generator (`usePollinationsChat` + `PollinationsImage`),
+  with new favicons and Open Graph images.
+- **Status:** inactive, no commits since Sep 15, 2024. History in [`CHANGELOG.md`](CHANGELOG.md).
+
 ## 🚀 Getting Started
 
 Follow these steps to get the project up and running:
@@ -9,7 +22,7 @@ Follow these steps to get the project up and running:
 1. **Clone the repository**:
 
     ```bash
-    git clone https://github.com/diogo-karma/pollinations-nextjs-example.git
+    git clone https://github.com/chakra-gold/pollinations-nextjs-example.git
     cd pollinations-nextjs-example
     ```
 
